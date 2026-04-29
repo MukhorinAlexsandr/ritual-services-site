@@ -1,0 +1,136 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 30 25% 97%;
+    --foreground: 228 32% 14%;
+    --primary: 346 45% 33%;
+    --primary-foreground: 0 0% 100%;
+    --muted: 30 18% 94%;
+    --muted-foreground: 220 12% 45%;
+    --accent: 346 45% 33%;
+    --accent-foreground: 0 0% 100%;
+    --border: 30 15% 88%;
+    --ring: 346 45% 33%;
+    --card: 0 0% 100%;
+    --card-foreground: 228 32% 14%;
+    --secondary: 30 18% 94%;
+    --secondary-foreground: 228 32% 14%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --input: 30 15% 88%;
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+/* Плавный отступ при переходе к якорям (фиксированная шапка) */
+[id] {
+  scroll-margin-top: 5.5rem;
+}
+
+.prose h1, .prose h2, .prose h3 {
+  @apply font-serif text-ritual-dark;
+}
+
+.section-padding {
+  @apply py-20 md:py-28;
+}
+
+.section-padding-sm {
+  @apply py-14 md:py-20;
+}
+
+.gradient-dark {
+  background: linear-gradient(135deg, #1a1f2e 0%, #242a3d 50%, #1a1f2e 100%);
+}
+
+.gradient-accent {
+  background: linear-gradient(135deg, #7b2d3f 0%, #9b3d4f 100%);
+}
+
+.gradient-gold {
+  background: linear-gradient(135deg, #c9a96e 0%, #dfc18a 50%, #c9a96e 100%);
+}
+
+.gradient-cream {
+  background: linear-gradient(180deg, #f8f5f0 0%, #ffffff 100%);
+}
+
+.gradient-warm-section {
+  background: linear-gradient(180deg, #ffffff 0%, #f8f5f0 50%, #ffffff 100%);
+}
+
+.text-gradient-gold {
+  background: linear-gradient(135deg, #c9a96e 0%, #dfc18a 50%, #c9a96e 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.glass-dark {
+  background: rgba(26, 31, 46, 0.9);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.card-hover {
+  @apply transition-all duration-300 ease-out;
+}
+.card-hover:hover {
+  @apply -translate-y-1.5 shadow-ritual-hover;
+}
+
+.shimmer-bg {
+  background: linear-gradient(
+    110deg,
+    transparent 25%,
+    rgba(201, 169, 110, 0.08) 37%,
+    transparent 63%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 3s linear infinite;
+}
+
+.divider-gold {
+  @apply mx-auto block h-px w-16;
+  background: linear-gradient(90deg, transparent, #c9a96e, transparent);
+}
+
+.divider-gold-wide {
+  @apply mx-auto block h-px w-32;
+  background: linear-gradient(90deg, transparent, #c9a96e 30%, #c9a96e 70%, transparent);
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

@@ -1,0 +1,44 @@
+Поместите сюда картинки для страницы «Услуги».
+Имя файла должно точно совпадать с одним из перечисленных ниже.
+
+Формат: .jpg или .jpeg (если картинка в .png — переименуйте в .jpg при копировании сюда)
+
+--- Список имён файлов (по одной картинке на услугу) ---
+
+1. organizaciya-pohoron      → Организация похорон
+2. kremaciya                → Кремация
+3. pominalnye-obedy         → Поминальные обеды
+4. traurnyy-zal             → Траурный зал (можно несколько фото — см. ниже)
+5. ritualnye-tovary         → Ритуальные товары (можно несколько фото — см. ниже)
+6. ogrady                   → Изготовление и установка оград
+7. blagoustroystvo          → Благоустройство мест захоронения
+
+--- Несколько фото (слайдер) для Траурного зала и Ритуальных товаров ---
+
+Траурный зал:
+  traurnyy-zal.jpg      (первое фото)
+  traurnyy-zal-2.jpg
+  traurnyy-zal-3.jpg
+  ... можно добавить traurnyy-zal-4.jpg и т.д.
+
+Ритуальные товары (вкладки — Гробы и обивка, Венки и корзины, Кресты, Покрывала):
+  Гробы и обивка:  ritualnye-tovary, ritualnye-tovary2-5, ritualnye-tovary23-25, groby-venki-1…5
+  Венки и корзины: ritualnye-tovary6-13, venki-korziny
+  Кресты:          ritualnye-tovary14-22
+
+Покрывала, одежда для усопших и сопутствующие товары:
+  Добавьте PNG с именами pokryvala-1.png, pokryvala-2.png… (или любые .png).
+  Затем выполните:  node scripts/convert-pokryvala.mjs
+  Файлы будут конвертированы в JPG и появятся в карточке автоматически.
+
+--- Примеры полных имён файлов ---
+
+  organizaciya-pohoron.jpg
+  kremaciya.jpg
+  pominalnye-obedy.jpg
+  traurnyy-zal.jpg
+  ritualnye-tovary.jpg
+  ogrady.jpg
+  blagoustroystvo.jpg
+
+Главное — без пробелов, латинскими буквами, с расширением .jpg (или .jpeg).
